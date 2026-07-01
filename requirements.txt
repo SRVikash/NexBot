@@ -1,0 +1,9 @@
+fastapi==0.111.0
+uvicorn==0.30.1
+opencv-python==4.10.0.84
+https://github.com/Gourieff/Assets/raw/main/Insightface/insightface-0.7.3-cp313-cp313-win_amd64.whl
+numpy>=2.1.0
+pydantic>=2.8.0
+pydantic-settings>=2.4.0
+onnxruntime>=1.20.0
+sqlite3-binary; python_version < '3.11'
